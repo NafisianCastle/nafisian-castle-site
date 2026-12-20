@@ -1,6 +1,6 @@
 # Nafisian Castle website
 
-Static company website: plain HTML and one CSS file, no build step.
+Static company website: plain HTML, one CSS file and product screenshots, no build step. Product screens in `public/assets/shots` come from the Shopneel mockups, the Landlord demo tour and the Finance OS app (demo data).
 
 All pages live in `public/`. `wrangler.jsonc` tells Cloudflare to serve that folder.
 
@@ -8,7 +8,7 @@ All pages live in `public/`. `wrangler.jsonc` tells Cloudflare to serve that fol
 - `index.html` home: products, services, contact prompt
 - `products/shopneel.html`, `products/landlord.html`, `products/finance-os.html`
 - `services.html`, `about.html`, `contact.html`, `privacy.html`
-- `assets/style.css`, `assets/logo.svg`, `favicon.svg`
+- `assets/style.css`, `assets/logo.svg`, `assets/shots/`, `favicon.svg`
 
 ## Before launch
 - The contact address `hello@nafisiancastle.com` appears in the footer, contact and privacy pages. Change it if you pick another domain, and set the mailbox up before going live.
