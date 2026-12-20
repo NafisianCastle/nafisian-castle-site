@@ -2,6 +2,8 @@
 
 Static company website: plain HTML and one CSS file, no build step.
 
+All pages live in `public/`. `wrangler.jsonc` tells Cloudflare to serve that folder.
+
 ## Pages
 - `index.html` home: products, services, contact prompt
 - `products/shopneel.html`, `products/landlord.html`, `products/finance-os.html`
@@ -13,8 +15,12 @@ Static company website: plain HTML and one CSS file, no build step.
 - Read the product facts against each product's own site (they were taken from shopneel.app, landlordsbd.com and finance-operating-system.vercel.app on 20 Dec 2026).
 
 ## Preview locally
-    python3 -m http.server 8000
+    python3 -m http.server 8000 -d public
 then open http://localhost:8000
 
-## Deploy
-Any static host works. On Vercel: import the repo, framework "Other", no build command, output directory `.`. Then add your domain under Project > Domains.
+## Deploy on Cloudflare
+1. In the Cloudflare dashboard open Workers & Pages, select Create application, then GitHub, and pick this repository.
+2. Keep the project name `nafisian-castle-site` (it must match `name` in `wrangler.jsonc`), leave the build command empty, and select Save and Deploy.
+3. In the new Worker, open Settings, then Domains & Routes, and add `nafisiancastle.com` and `www.nafisiancastle.com` as custom domains.
+
+Any other static host works too: serve the `public/` folder.
