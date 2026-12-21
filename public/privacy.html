@@ -4,27 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy | Nafisian Castle</title>
-<meta name="claude:search" content="Draft website for Nafisian Castle, a software studio in Dhaka, Bangladesh. It shows three products, Shopneel point of sale, Landlord rent and property records, and Finance OS personal finance, with real app screens, plus custom software and automation services. Concrete grey walls with circle and arch openings, lake green bands and a marigold contact band.">
+<meta name="claude:search" content="Draft website for Nafisian Castle, a software studio in Dhaka, Bangladesh. It presents three products, Shopneel point of sale, Landlord rent and property records and Finance OS personal finance, with framed app screens, plus custom software, automation, a four-step process and a contact form. Clean white and soft grey pages with an indigo accent, in the style of international software companies.">
 <meta name="description" content="Privacy notice for the Nafisian Castle website.">
 <meta property="og:title" content="Privacy | Nafisian Castle">
 <meta property="og:description" content="Privacy notice for the Nafisian Castle website.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="top"><div class="wrap">
-<a class="mark" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36">Nafisian Castle</a>
-<nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#products">Products</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<header class="nav"><div class="wrap">
+<a class="logo" href="index.html"><img src="assets/logo.svg" alt="" width="34" height="34">Nafisian Castle</a>
+<nav class="links" id="links" aria-label="Main"><a href="index.html#products">Products</a><a href="services.html">Services</a><a href="index.html#process">How we work</a><a href="about.html">About</a></nav>
+<a class="btn primary small cta" href="contact.html">Start a project</a>
+<button class="menu-btn" type="button" aria-label="Open menu" aria-controls="links" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div></header>
 <main>
 
-<section class="section"><div class="wrap prose">
-<h1 style="font-size:clamp(34px,5vw,56px)">Privacy</h1>
-<p class="note" style="margin-top:16px">Last updated December 2026</p>
+<section class="pagehead"><div class="wrap"><h1 style="font-size:clamp(34px,4.6vw,56px)">Privacy</h1><p class="lead">Last updated December 2026</p></div></section>
+<section class="sec"><div class="wrap prose">
 <p>This notice covers the Nafisian Castle company website only. Shopneel, Landlord and Finance OS each have their own privacy policy on their own websites.</p>
 <h2>What this website collects</h2>
-<p>This website has no sign-in, no forms, no analytics and no advertising cookies. Our hosting provider keeps standard server logs, such as IP addresses and the pages requested, to run and protect the site.</p>
+<p>This website has no sign-in, no analytics and no advertising cookies. The contact form doesn't send anything to us by itself: it opens your own email app. Our hosting provider keeps standard server logs, such as IP addresses and the pages requested, to run and protect the site.</p>
 <h2>When you email us</h2>
 <p>If you email hello@nafisiancastle.com, we use your name, address and message only to reply and to work with you. We don't sell or share it, and we delete it when it is no longer needed.</p>
 <h2>Questions</h2>
@@ -33,11 +34,21 @@
 
 </main>
 <footer><div class="wrap">
-<div><b>Nafisian Castle</b><br>A software studio in Dhaka, Bangladesh, making software that holds up.</div>
-<ul><li><b>Products</b></li><li><a href="products/shopneel.html">Shopneel</a></li><li><a href="products/landlord.html">Landlord</a></li><li><a href="products/finance-os.html">Finance OS</a></li></ul>
-<ul><li><b>Studio</b></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="privacy.html">Privacy</a></li></ul>
-<ul><li><b>Talk to us</b></li><li><a href="contact.html">hello@nafisiancastle.com</a></li></ul>
-<div class="fine">&copy; 2026 Nafisian Castle. Product screens show demo data.</div>
+<div class="grid">
+<div><a class="logo" href="index.html"><img src="assets/logo.svg" alt="" width="34" height="34">Nafisian Castle</a><p>Software studio in Dhaka, Bangladesh. We build our own products and software for growing businesses.</p></div>
+<div><h4>Products</h4><ul><li><a href="products/shopneel.html">Shopneel</a></li><li><a href="products/landlord.html">Landlord</a></li><li><a href="products/finance-os.html">Finance OS</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Get in touch</h4><ul><li><a href="mailto:hello@nafisiancastle.com">hello@nafisiancastle.com</a></li><li>Dhaka, Bangladesh</li></ul></div>
+</div>
+<div class="base"><span>&copy; 2026 Nafisian Castle. All rights reserved.</span><span><a href="privacy.html">Privacy</a> &nbsp; Product screens show demo data.</span></div>
 </div></footer>
+<script>
+{const b=document.querySelector('.menu-btn'),l=document.getElementById('links');
+b.addEventListener('click',()=>{const o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')});
+const f=document.getElementById('brief');
+if(f)f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);
+const body=`Name: ${d.get('name')}\nCompany: ${d.get('company')||'-'}\nInterested in: ${d.get('topic')}\n\n${d.get('message')}`;
+location.href='mailto:hello@nafisiancastle.com?subject='+encodeURIComponent('Project enquiry: '+d.get('topic'))+'&body='+encodeURIComponent(body)});}
+</script>
 </body>
 </html>

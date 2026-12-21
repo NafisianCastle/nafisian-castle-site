@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Nafisian Castle">
-  <path fill="#1f5a48" d="M6 14h8v-6h8v6h6v-6h8v6h6v-6h8v6h8v44H6z"/>
-  <circle cx="32" cy="27" r="9" fill="#cfd0c9"/>
-  <path fill="#e8a317" d="M24 58V44a8 8 0 0 1 16 0v14z"/>
+  <rect width="64" height="64" rx="16" fill="#4f46e5"/>
+  <path fill="#fff" d="M14 50V22h6v-6h6v6h4v-8h4v8h4v-6h6v6h6v28H38V40a6 6 0 0 0-12 0v10z"/>
+  <circle cx="32" cy="27" r="3" fill="#ffc83d"/>
 </svg>
