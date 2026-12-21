@@ -161,3 +161,4 @@ footer .fine{grid-column:1/-1;border-top:1px solid #2c3d36;padding-top:20px;font
   .top nav{width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -8px 6px}
   .top nav a{flex:none;padding:9px 11px}
 }
+footer ul{align-content:start}
