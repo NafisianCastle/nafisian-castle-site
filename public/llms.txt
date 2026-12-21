@@ -1,0 +1,19 @@
+# Nafisian Castle
+
+> Nafisian Castle is a software studio in Dhaka, Bangladesh. It makes three products, Shopneel, Landlord and Finance OS, and builds custom software and business automation for other businesses.
+
+## Products
+- [Shopneel](https://nafisiancastle.com/products/shopneel): Point of sale and stock software for pharmacies, grocery shops, super shops, restaurants and cafes in Bangladesh. The till keeps selling without internet and syncs later. Free during early access. Website: https://shopneel.app
+- [Landlord](https://nafisiancastle.com/products/landlord): Rent, tenants, flats, shops and land plots in one place for property owners in Bangladesh. Free, on the web and phone. Website: https://landlordsbd.com
+- [Finance OS](https://nafisiancastle.com/products/finance-os): Personal finance app in taka for cash, bKash, Nagad and bank balances, budgets and goals. Data stays on the user's device. Free and open source (MIT). Website: https://finance-operating-system.vercel.app
+
+## Services
+- [Services](https://nafisiancastle.com/services): Custom web, Windows and mobile software; WhatsApp and Messenger order assistants and workflow automation; setup and training for Shopneel and Landlord.
+
+## Company
+- [About](https://nafisiancastle.com/about): Who we are and how we build.
+- [Contact](https://nafisiancastle.com/contact): Email hello@nafisiancastle.com. Based in Dhaka, Bangladesh.
+
+## Key facts
+- All products support Bangla and English and show prices in taka.
+- Every client project starts with a written plan with scope, timeline and price.
